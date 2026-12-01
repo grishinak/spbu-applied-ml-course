@@ -238,6 +238,9 @@ __marimo__/
 *.joblib
 *.npy
 *.npz
+*.parquet
+*.arrow
+*.feather
 
 # Archives
 *.zip
