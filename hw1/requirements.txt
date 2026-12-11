@@ -1,0 +1,17 @@
+# Install the appropriate PyTorch build first when using CUDA.
+torch>=2.6,<3
+torchvision>=0.21,<1
+timm>=1.0.9,<2
+
+# Data, metrics and plots.
+datasets>=3,<6
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.1,<4
+Pillow>=10
+scikit-learn>=1.4,<2
+tqdm>=4.66,<5
+
+# Jupyter kernel and notebook output.
+ipython>=8.20
+ipykernel>=6.29
