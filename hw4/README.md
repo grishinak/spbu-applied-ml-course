@@ -6,9 +6,7 @@
 измеряем macro-F1, время и расход токенов.
 
 В `benchmark.csv` 120 отзывов с метками `POSITIVE`, `NEGATIVE` и
-`NEUTRAL_OR_MIXED`. Ассистент присвоил метки после просмотра текстов. Исходные
-оценки использованы при отборе примеров. Перед сдачей автор работы проверяет
-эталон по правилам из ноутбука. В `train`, `dev` и `test` входят 32, 24 и 64
+`NEUTRAL_OR_MIXED`. Исходные оценки использованы при отборе примеров. В `train`, `dev` и `test` входят 32, 24 и 64
 отзыва соответственно. Двенадцать пилотных отзывов входят в `dev`.
 [Источник данных](https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews)
 · [Версия CSV](https://huggingface.co/datasets/Censius-AI/ECommerce-Women-Clothing-Reviews/tree/3672e79)
