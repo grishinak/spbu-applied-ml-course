@@ -1,0 +1,121 @@
+id,text,label,split
+clothing_review_15900,This  is more of a cover up than something you would wear out .,NEUTRAL_OR_MIXED,train
+clothing_review_16689,This is a super cute tunic - it is simply way too big.,NEUTRAL_OR_MIXED,train
+clothing_review_03892,This is a very cute designed shirt but it fits very boxy and runs large,NEUTRAL_OR_MIXED,train
+clothing_review_04668,Cute top. fits short but roomy. will get a lot of use in my wardrobe.,POSITIVE,train
+clothing_review_23197,A good sweater but something about it was just not right for me. just didn't feel like i would wear it.,NEGATIVE,train
+clothing_review_09841,"Looks great from the front, but from the side it looks like a maternity top.",NEUTRAL_OR_MIXED,train
+clothing_review_17942,Runs a tad big but not enough to say it runs large if that makes sense - but just beautiful!,POSITIVE,train
+clothing_review_02068,"Super cute, flattering design but the material is itchy so it's going back:(",NEGATIVE,train
+clothing_review_18014,Sweet leg warmers that are fun and cute too! kept me warm when out in this frosty morning!,POSITIVE,train
+clothing_review_17373,"Run large and leg is very wide. even sizing down, they seemed too floppy.",NEGATIVE,train
+clothing_review_10579,"This dress has a marilyn feel to it, felt like a dream",POSITIVE,train
+clothing_review_02258,Hangs terribly off the chest. tent-like. looks maternity. no thanks.,NEGATIVE,train
+clothing_review_05621,This romper was cute and short but not too short. the fabric is soft and elegant.,POSITIVE,train
+clothing_review_14546,"It's a beautiful top, but not for the price. very thin material (not see-through though), i fear it may easily rip.",NEGATIVE,train
+clothing_review_15232,"In love with this blouse, i first got in ivory went back and got in black, you can dress casual or up.",POSITIVE,train
+clothing_review_08225,I returned this as it was way too boxy/loose. ordered a size small but probably needed to size down.,NEGATIVE,train
+clothing_review_05615,"Beautiful dress; however, the top was small for my chest and the rest ran large.",NEUTRAL_OR_MIXED,train
+clothing_review_08657,"Dress cut was great, but the collar was so oblong that it looked space-age.",NEUTRAL_OR_MIXED,train
+clothing_review_06286,"Such a pretty fall sweater. nice fit. wore it once out shopping and it snagged :( had to return, sadly.",NEGATIVE,train
+clothing_review_08623,"Cute, but didnt realize it was sweatshirt material. due to that, returning.",NEGATIVE,train
+clothing_review_02100,Has anybody washed this shirt a second time? just curious if it continues to shrink.,NEUTRAL_OR_MIXED,train
+clothing_review_21407,An awful dress! retailer why didn't you post my last review. i would not even give it a quarter of a star.,NEGATIVE,train
+clothing_review_14834,It was huge. material looked good but was too bulky. will be returning it.,NEGATIVE,train
+clothing_review_08006,"I thought the sweater itself was beautiful, but found the fabric to be stiff and itchy.",NEUTRAL_OR_MIXED,train
+clothing_review_12080,These pajama pants are beautiful but very sheer and very delicate.  not ideal for a mom with kids,NEUTRAL_OR_MIXED,train
+clothing_review_06762,Loved loved loved the shirt but...the material was so thin,NEUTRAL_OR_MIXED,train
+clothing_review_03777,Material is too thin and quality is poor,NEGATIVE,train
+clothing_review_12478,Not flattering if your have large top. made well and very cute for thin no boob person,NEUTRAL_OR_MIXED,train
+clothing_review_10476,I'm anxious to wear this dress with boots. i love the colors and print. perfect for work and evenings out.,POSITIVE,train
+clothing_review_11882,Beautiful colors. lovely style. feminine and has a nice flow. fiattering fit in back also. nice holiday blouse. really very pretty.,POSITIVE,train
+clothing_review_07379,This product fit perfectly. the color is as pictured or slightly bigger. perfect for a day or night out,POSITIVE,train
+clothing_review_06514,"A great staple to pull out on chilly mornings. i am 5'9"" so the arm length was perfect",POSITIVE,train
+clothing_review_05126,"This top is really cute but shorter in length than expected.  plus, it shrunk considerably!",NEUTRAL_OR_MIXED,dev
+clothing_review_05012,I lived the front and back designs but didn't like the fit.,NEUTRAL_OR_MIXED,dev
+clothing_review_00845,Unusual color. expensive even on sale.,NEGATIVE,dev
+clothing_review_22126,Super itchy! had to return.,NEGATIVE,dev
+clothing_review_01645,"Runs large and pocket detail is very prominent. wanted a crisper, trouser-like pant--this is not it!",NEGATIVE,dev
+clothing_review_04529,"Nice lines, just a bit tight if you have larger / more muscley shoulders.",POSITIVE,dev
+clothing_review_17977,A pretty blouse but the polyester fabric makes it incredibly warm and uncomfortable on after a while. had to return it.,NEGATIVE,dev
+clothing_review_18004,"These pants are great! they are comfortable, light and flowy. they are perfect for summer!",POSITIVE,dev
+clothing_review_05175,It's nice material but the design makes you look like a pregnant lady,NEGATIVE,dev
+clothing_review_13272,"This is a thick sweater. it is pretty, but has a short length.",NEUTRAL_OR_MIXED,dev
+clothing_review_16437,Super cute but order at least one size up,POSITIVE,dev
+clothing_review_15895,"Love the knit, color, texture--but oddly a short and boxy fit...and so...not flattering.",NEUTRAL_OR_MIXED,dev
+clothing_review_19469,This dress is very pretty and we'll made. it runs pretty big though and i would suggest going a size down.,POSITIVE,dev
+clothing_review_12192,"Beautiful sweater, perfect length, surprisingly warm",POSITIVE,dev
+clothing_review_22758,This tank is soft and flexible. great fit with wonderful material. very pleased.,POSITIVE,dev
+clothing_review_07473,Much lower quality than other robes i have purchased,NEGATIVE,dev
+clothing_review_03551,"Really liked this dress, but it ran too big for me.",NEUTRAL_OR_MIXED,dev
+clothing_review_02374,"The fabric is too sheer, also looks like sleepwear. just not my thing.",NEGATIVE,dev
+clothing_review_09908,"The high neck and ""square-ness"" did not work for me .. but might for someone else.",NEGATIVE,dev
+clothing_review_12356,Liked the netting around the collar but the whole blouse was very baggy. order size down.,NEUTRAL_OR_MIXED,dev
+clothing_review_03068,"Shoulders hide bra straps well - relaxed, but flattering fit. comfy, but can be dressed up!",POSITIVE,dev
+clothing_review_18532,"Very cute dress, just way too big. i ordered it online, wish i would have gone a size smaller.",NEUTRAL_OR_MIXED,dev
+clothing_review_02862,A little boxy but will be a go to basic. the off set ruffle gives interest,POSITIVE,dev
+clothing_review_14103,Dress runs very large. quality is great and the pockets are a great addition.,NEUTRAL_OR_MIXED,dev
+clothing_review_15862,"This top is really cute and i love the design. however, the first time i wore it, the waste band started unraveling.",NEGATIVE,test
+clothing_review_21862,"Going to alter shoulders straps by shortening for a better fit. petite size would have fit better, but was sold out.",NEUTRAL_OR_MIXED,test
+clothing_review_20179,"Fits large, wrinkles easily and not what i expected for the price.",NEGATIVE,test
+clothing_review_06658,"Well made but strange fit. the medium was long and narrow, waaay too small.",NEUTRAL_OR_MIXED,test
+clothing_review_00299,"I'm 5'4"" 125 lbs ordered small. fits perfect. super soft denim. love the color love the worn in feel",POSITIVE,test
+clothing_review_02043,"I love this top, wish they had it in more colors, i would buy more!",POSITIVE,test
+clothing_review_09428,"Cute top, not great on me. beautiful, bright color.",NEUTRAL_OR_MIXED,test
+clothing_review_15942,It's such a pretty top but i felt that it looked maternity-ish so i returned it.,NEGATIVE,test
+clothing_review_16707,"Note: if you have a large chest, the seams hit in an unflattering spot. nice shirt, just not great for the price.",NEGATIVE,test
+clothing_review_23121,Cute design for a casual top. however it was a little snug on the bust for a medium. i returned it,NEGATIVE,test
+clothing_review_09388,I purchased this sweater online and it's amazing. styling with jeans is nice but to me dark navy pants works the best.,POSITIVE,test
+clothing_review_02179,"Great color, soft fabric, but waaaaay too long. more like a night shirt than a t-shirt.",NEUTRAL_OR_MIXED,test
+clothing_review_22909,"I ordered this online and i love the style, but didn't like the print as much as i thought i would.",NEUTRAL_OR_MIXED,test
+clothing_review_06482,This jacket is very cozy but i had to send it back. i think it will be great on a taller person.,NEGATIVE,test
+clothing_review_14608,Way too big and had a granny like styling. was very excited but ultimately took it back.,NEGATIVE,test
+clothing_review_03699,Love the wear of these jeans but they run small! designed holes have grown much larger-i don't dryer dry them.,NEUTRAL_OR_MIXED,test
+clothing_review_19826,"It didn't work with my frame at all, but is very nice!",NEUTRAL_OR_MIXED,test
+clothing_review_16394,"Love the detail of this top; however, it runs large and had no shape on me",NEUTRAL_OR_MIXED,test
+clothing_review_22114,"I love these jeans, but they run small. i recommend ordering one size up.",POSITIVE,test
+clothing_review_13996,So comfortable and soft but starting pilling after one wear! sending back.,NEGATIVE,test
+clothing_review_19003,Great color and quality but very boxy. even with the drawstring there is no shape going on here.,NEUTRAL_OR_MIXED,test
+clothing_review_18387,So much right but then....too short.,NEUTRAL_OR_MIXED,test
+clothing_review_14301,I had high hopes for this top but it was too big and too much fabric.,NEGATIVE,test
+clothing_review_00312,True to size on the neckline and arms but extremely large and puffy in the torso. very unflattering cut!,NEGATIVE,test
+clothing_review_06216,Love the movement of the blouse and how it falls. great quality material.,POSITIVE,test
+clothing_review_21572,This will be a frequently worn item. print is beautiful and the fit is comfy and classy.,POSITIVE,test
+clothing_review_19429,"Great fabric, details, construction...but, it is not grey!! definitely shades of brown!! i do like the look & style of this top.",NEUTRAL_OR_MIXED,test
+clothing_review_18973,The details and colors are exquisite. stop hesitating and get this dress,POSITIVE,test
+clothing_review_14272,"Love the style and fit, but it does stretch out during wear. by the end of the day, it feels big.",NEUTRAL_OR_MIXED,test
+clothing_review_14885,Like it; but it's quite short and rather boxy. i'll keep it because it's pretty versatile.,POSITIVE,test
+clothing_review_01695,The material is cheap and looks torn. not as nice as the picture.,NEGATIVE,test
+clothing_review_22648,"Very figure flattering!! i am 5'6"" 128 lbs 32b chest and size xs is perfect",POSITIVE,test
+clothing_review_05263,"Very comfortable, but ran small. great quality and great look.",POSITIVE,test
+clothing_review_06296,"Awful color, horribly wrinkled and just a mess...so disappointed",NEGATIVE,test
+clothing_review_06407,The xxs petite fit great except in bust and shoulder area. i'm a 32a and it was really tight.,NEUTRAL_OR_MIXED,test
+clothing_review_07309,"A little thin, but overall very cute. i like it with waist high skirts.",POSITIVE,test
+clothing_review_17819,I bought this top in every color. the fit is so flattering and just flows so nicely - not too big. love!,POSITIVE,test
+clothing_review_06553,I loved the color of these but they bagged out with just one wear. they are going back to store.,NEGATIVE,test
+clothing_review_00498,Cropped and wide- would look cuter on someone who is more petite. was too wide and cropped for me. very sheer.,NEGATIVE,test
+clothing_review_16656,Very small! so disappointed! they did not even have a size for me to exchange a day later when they arrived!,NEGATIVE,test
+clothing_review_19600,"These shorts are comfortable but so stylish. even though, i love many of retailer shorts, these are one of my favorites.",POSITIVE,test
+clothing_review_09552,"The fabric is so soft, but it was too roomy in the top and miid-section so it didn't flatter my body.",NEUTRAL_OR_MIXED,test
+clothing_review_18834,"I love the details and design of this top- my only issue is the top is a bit too ""flowy"".",POSITIVE,test
+clothing_review_08919,This dress is beautiful but the bottom half was too tight for my shape.,NEUTRAL_OR_MIXED,test
+clothing_review_08893,I loved this but couldn't believe how small it was.,NEUTRAL_OR_MIXED,test
+clothing_review_19414,"Very cute shirt, well made, nice detail, but a little long for my taste but i did keep it",POSITIVE,test
+clothing_review_19254,"Looks great on the model, but if you're curvy it looks very frumpy.",NEGATIVE,test
+clothing_review_18028,"Great color but frumpy fit. if you have any bust, it looks a bit like maternity",NEUTRAL_OR_MIXED,test
+clothing_review_21348,I haven't worn it yet. i tried it on when i got it and like it alot,POSITIVE,test
+clothing_review_12395,"Nicely made, pretty details, but it's cropped fairly short and is rather boxy. wore with orange linen pants and it was cute!",POSITIVE,test
+clothing_review_16490,Fit great with moving room. colors very vibrant. just right for a house with lots of cool air conditioning!,POSITIVE,test
+clothing_review_05714,This shirt runs extremely large. looks boxy and unflattering.,NEGATIVE,test
+clothing_review_13316,"Great boyfriend style jeans. run large, though - i had to order a size down.",POSITIVE,test
+clothing_review_07080,This is a tts cami that should be a staple in everyone's closet. great for layering.,POSITIVE,test
+clothing_review_07576,"Love this blouse, however upon every time i wear it, a new button pops off. i have had to replace every button!",NEGATIVE,test
+clothing_review_08332,"Very well made, wonderful fabric. fit perfectly everywhere but the bust.",NEUTRAL_OR_MIXED,test
+clothing_review_14263,"Bought this shirt in mid-july, washed twice (cold, delicate) and hung to dry. already holes/falling apart",NEGATIVE,test
+clothing_review_10379,It's a beautiful skirt. the color is vivid and the skirt is flattering.,POSITIVE,test
+clothing_review_19034,"Loved this top, but had to return it. the collar is gorgeous but terrible quality",NEGATIVE,test
+clothing_review_05759,This is an attractive shirt but runs big. i ordered the black and white.,NEUTRAL_OR_MIXED,test
+clothing_review_08240,Too floppy; light and comfortable material but the tie-neck needs a shirt with a bit more structure.,NEUTRAL_OR_MIXED,test
+clothing_review_16814,"This dress would have been perfect in a medium petite. beautiful dress, wish i had sized down",NEUTRAL_OR_MIXED,test
+clothing_review_10994,Material cheap. too small. good idea for design. love princess cut but bad material. good idea though. sending back,NEGATIVE,test
+clothing_review_17319,"This is probably my new favorite bathing suit. the colors are a tad different than in the picture, but still really pretty",POSITIVE,test
